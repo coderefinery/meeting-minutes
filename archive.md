@@ -1,3 +1,711 @@
+## 2026-12-14
+
+Attending: MJ, FR, SW, HM, SR, MM, AHM, JM, BL, DI
+
+- Short report from learner persona workshop, please add your thoughts
+
+- Report from the MOOC working group
+    - started over a year ago
+    - https://hackmd.io/@coderefinery/coderefinery-git-intro-mooc
+    - lots of people showed interest, not many active
+    - started with a RISE MOOC platform (Canvas), some trainers got access
+        - trial course set up
+        - some additions in our normal workshop materials
+        - later realized: should be platform agnostic, some other platforms/ways investigated,eg EOSC
+        - idea: evaluate exercises, quizes and how to give credit
+- Zulip integration as discussion forum?
+- Infrastructure updates discussed last week, video cutting
+- Gaps in provision of CodeRefinery materials and gathering feedback
+    - MOOC could fill this
+    - Since we are all busy, think incremental changes, and using things we already have
+- Asynch learning material
+    - need maintenance, keeping relevant
+    - how to hook people, initiate some purchase later?
+        - What could we offer after we got people hooked by basic free training
+- Maintainance: integrated into sphinx lesson, generating two different formats from our basic lesson markdown
+- We could create "MOOC" lesson based on some older materials that we do not teach anymore?
+- Could provide opportunities for other timezones
+- Current primary focus: Get our work funded, sustainable. Maybe the hook for purchased
+- Name important: On-demand
+- MM: Feedback mechanism important
+    - in-person: relationship between teacher and learner
+    - Online: How could we get feedback about their learning?
+    - One way: collaborative notes, but only during workshop
+- Feedback from people joining at different times? How can we be reached? What students are struggling with.
+
+## 2026-12-07 
+
+New zoom link: https://cscfi.zoom.us/j/69840878342?pwd=pIJGjxCKe1MPTgJrtWIaWa7NkabPoe.1
+
+Attending: SW, SR,TP, FR, BT, JH, BL
+  
+- FYI: 
+    - Current scenario in proposal: CR4 (the project) ends in the end of 2027, CR Governance charter takes over after that
+        - NO: Multiple different scenarios around
+        - SW to find document with dates
+    - 2027 workforce to be decided mid December, talk to your steering group representative about your availability and funding
+    - NoBSC registration and submission open: https://aaltoscicomp.github.io/NoBSC27/
+
+- Infrastructure update suggestion by Frankie
+    - Development hell comparison british train network and CodeRefinery MOOC
+    - Fancy things that have been done before in other places: high speed rails and MOOC
+        - Could be separate systems
+    - traditional MOOC
+        - peer grading, async vs sync
+        - progress tracking needs sys admin and cyber security concern
+    - Proposal for working group:
+        - rationalise infrastructure (less copying, repo)
+        - style guide/design system for website (help LLM assisted stuff looking good)
+        - enabling workshop and async (MOOC like)
+    - Workshop mode: currently too many differnt links -> providing a frame for eevrything
+    - CR Async: Improve experience of watching old videos, tracking progress, certificate tasks 
+    - No service side component
+    - Comments: 
+        - From a MOOC sceptic: Nice things of CR, setting CR apart: interactivity withing the lesson. There should be some way to ask questions and get answers in reasonable time. Wondering how much effort is worth it for async things.
+            - An alternative way to get the knowledge without a workshop
+            - Consider: what do we want to spend our time on?
+        - Zulip could be used for questions and interaction
+            - from zoom chat: IT could even be some form of bot, that throws questions into Zulip and possibly returns answers into some HackMD?
+        - Sustainability: **What is in it for CR to be doing this?**
+            - Maintenance?
+            - People could have a look and then request new courses
+- Pubudu: Has developed RAG system to work with training materials
+    - Who funds the AI tokens?
+    - University runs locally the test instance in Norway
+
+- Next week: MOOC update
+
+
+
+## 2026-11-23
+
+Attending: SW, MJ, BL, HM, BT, RD, SR, DI, MM
+
+- FYI: 
+    - Governance group had first meeting last week: Build common understanding of what CR is, who it is for, and what it offers to different stakeholder groups; next meeting 18.12
+    - Steering group meeting on 15.12: Confirmation of available working hours for 2027 per partner
+        - Work planning meeting for 2027 with team: Wed 16.12 / Thu 17.12 at 13 CET or 21.12 at 14 CET (team meeting time) -> SW to send scheduling poll with few dates -> https://www.when2meet.com/?40029853-dnUMc
+            - Workshops
+            - Outreach / Sharing 
+            - Sustainability topics: Maintainers, governance, ways of working
+            - MOOC / self-learning CodeRefinery (in itself not a sustainability plan)
+- December team meetings
+    - 30.11 open chat, no hosts no decisions
+    - 7.12 Info and discussion on suggested infra updates (no decision yet, just building common understanding)
+    - Additional suggestion: 11.12 9/10/11 CET to work on learner personas for workshop/lessons
+        - 11.12 10 CET, SW will send invite; done
+    - 14.12 Info and discussion on MOOC progress (no decision yet, just getting to same page)
+    - 16/17/21.12 (see above)
+
+---
+
+To be continued in January (not discussed in this meeting):
+- Continuation of workshop discussion from last week: Exercises during the workshop
+    - Week 1 is good, interactive & engaging
+    - Week 2 lessons: What can we add/mark optional for learner engagement?
+        - Reproducible research
+        - Social coding
+        - Documentation
+        - GenAI
+        - Testing
+        - Modular code development
+
+## 2026-11-16
+
+Attending: MJ, FR, SR, MM, RD, HM, DI, SW
+
+- Spring workshop: March 9-11 and 16 - 18 2027.
+    - Sign up your interest in roles: https://coderefinery.zulipchat.com/#narrow/channel/316508-coderefinery-tools-workshop/topic/Spring.202027.20CR.20workshop/near/639663807
+    - Time:
+        - 10-15 CET (2 hours + 1 hour break + 2 hours)
+        - Demo/Discussion vs **hands-on exercises**? 
+            - "What would you think is most beneficial for the time we have?"
+                - Breakoutrooms until xx:20
+                - Notes: 
+                    - Room 1:
+                        - Demo, type-along, exercise
+                        - Type-along most difficult, difficult to catch up after getting lost/having issues
+                        - **Different lessons can use different strategies**
+                        - Lessons can provide basic foundation of concepts, even if not actively used.  This is still good.
+                        - Most important is maintainers/instructors take clear stance on how they prepare and tell their audience
+                    - Room 2: 
+                        - Some excersises are good to force people to **focus**. May be not enough time for some lessons. The  Git intro excecises are not complicated .
+                        -  Important have them during lesson, not as homework 
+                        -  **Need to plan time better** and make the excersise simpler that could be completed within the provided time.  
+                            -  Exercises need to be engaging
+                        - As participants should take some responsibility that they do learn something from the course. Excersises would help active learning (passive listnening)
+                    - Room 3: 
+                        - Michele says that learner personas would help to estimate the amount of time it actually takes to do the exercises and how interested they are in a hands on approach (he is obsessed with learner personas)
+                        - Frankie says that the git exercises should not be compromised on versus what they are now :+1:
+                        - Week 1 seems ok. Week 2 lends itself maybe to be less hands-on (but for higher engagement we need a mix)
+                        - different levels of committment 
+            - Common discussion: 
+                - Making exercises accessible, meetinng learners where they are
+                - Week 1 is pretty good these days, including exercises
+                - Considerations per exercises
+            - -> Expectation management/installation
+    - Tabled for later (not disucussed in this meeting): 
+        - Lesson order
+            - Move GenAI earlier?
+        - Difference between week 1 +2 : 
+            - Advertize git and week2 separately?
+            - Have intro ("how it all connects") to week 2 in week 1?
+
+- CodeRefinery MOOC
+    - One Suggestion: "better on demand self-learning"
+        - issue on between space navigation has been open for a while and could be worked on: https://github.com/coderefinery/coderefinery.org/issues/697 instead of MOOC
+        - make it a bigger working group
+        - What is MOOC?
+            - synchronous (longer timeouts), active teachers, involve massive group of learners?
+            - Naming needs to be discussed.
+            - Could mean adding self-assessment
+    -> Tabled to become its own meeting, 1 hour in future; following was not discussed:
+    - Working group needs new lead to coordinate and move things forward
+    - Trial with subset of lessons?
+    - What can be done without full LMS? "Advancing self-learnability without disturbing normal workshop"
+
+## 2026-11-09
+
+Attending: RD, HM, FR, BL, MJ, JM, SM, SW, MM
+
+- Clarification: CodeRefinery will run as before also in 2027, no changes for you, including in-person meetup; changes will apply to after 2027!
+- Governance group will meet soon to prepare the "beyond 2027" structure
+- Working groups status
+    - MOOC: Meeting postponed
+    - Paper: Questions asked during meetup -> will go into paper
+    - Citable lessons: TODO: PR needs review: https://github.com/coderefinery/coderefinery.org/pull/970/changes
+        - FR will take a look
+    - New: Seminar series needs pool of hosts, volunteers? Starting spring 2027
+        - Length: ~ 1 hour, small intros and let people follow up after
+        - Host: BL, SM
+        - Topics: 
+            - Agentic AI: BL
+- CodeRefinery spring workshop: March 9-11 and 16-18 2027
+- CodeRefinery at Nordic Love Data Week
+    - Mon 8.2 morning (or other day that week) 
+    - "What is CodeRefinery and why should you join (target group: students, researchers, all coders). Potential title to reflect the theme: Take good care of your code with CR"
+        - How long? -> SW
+        - HM interested
+- CodeRefinery in-person instructor training after Nordic-RSE conference 2027, 17.-18.6.27
+    - Trainers: RD, BL, ...? 
+    - Audience: New and old instructors
+- CodeRefinery at XXX (your local or field conference here)?
+    - IGARSS in Iceland
+- Flyer? 
+    - https://github.com/coderefinery/posters
+    - Nothing general exists, can be created
+
+## 2026-11-02 Lesson and instructor training updates
+
+Attending: RD, MM, VCR, DI, JM, MJ, BL, OT, BT
+
+- Any follow-up thoughts on the meetup last week?
+    - Good to meet, we should do it more
+- Workshop in March: no comments, on track
+- Python for SciComp: on track as far as we know, no comments
+- RD:CodeRefinery manuals stuff to add (instructor training, lesson development, etc)
+    - Big vision: Based on the meetup, I wanted to add some stuff to our material.
+    - Example things to add to https://coderefinery.github.io/sphinx-lesson-template/ - so lesson maintainers can use best practices
+        - Tabs
+        - Dropdown box for advanced informaiton
+        - Optional lessons
+        - Recommendation to have more images (not AI, proper license, source so they can be modified easily)
+            - How to people make figures? draw.io, typst, Mermaid
+            - Also it's nice to draw/sketch figures during the lesson itself.
+            - Even if figures are made live in front of learners, having base figures for instructors to copy from.
+            - Can we get some internal training on making nice figures quickly?
+        - Labeling advanced and optional material
+    - Lesson design (under "lesson development" on https://coderefinery.github.io/manuals/)
+        - Learner personas, at what level should you be teaching? How to make it appropriate for a wide audience?  Document what we expect for our typical lessons.
+        - Our goal of teaching is broad intro, but you can't teach too much technically
+    - Instructor training: additions/improvements
+        - Do we need a fourth instructor training session, or repurpose some of the other ones?
+        - How to present with free-flowing material.
+          - Slow down everything
+          - go through front page
+          - show sidebar
+          - hover mouse curser over what you are presenting
+        - Roleplay for some of the things
+          - Presenting
+          - Adapting to audience
+        - Why not make it part of existing sessions?  No need to make it longer.
+
+## 2026-10-12 Working groups status and invites
+
+Attending: RD, JR, MJ, FR, BL, DI, SR, HM, MM
+
+- Working groups - status, help needed and retirement
+    - CodeRefinery MOOC
+        - active; new person joining in January to contribute, plus new CSCer
+        - Next meeting: October 16 at 15 CET
+    - Data steward learner persona: restart in mid Nov
+    - Citable lesson 
+        - Mostly done, feedback wanted, blogpost to be done
+    - Social Coding
+        - Lesson updates happened
+        - Not enough feedback from workshop
+        - Additional podcast planned by Sabry
+            - Discussion with lawyer
+    - EVITA (https://www.evitahpc.eu)
+        - out of scope for CodeRefinery, but share with your HPC friends
+        - lets retire this
+    - CodeRefinery paper
+        - eg 10 simple rules style for doing CR workshop
+            - legal stuff could be added by Sabry
+            - strength of CR: very clear what can and not be done with our materials
+        - RD: some old possibly useful link: https://coderefinery.org/blog/2022/10/17/future-of-teaching/.  If it's about main parts of the CR style, my list includes: co-teaching, notes doc, livestream, portrait screenshare, local classrooms, lesson format.
+    - Coding with AI
+        - stays active
+    - Team recognition: WIP
+- New working groups suggestions
+    - Lesson maintainers
+        - Meets every second Friday each month, contact SW if you want to become a CodeRefinery lesson maintainer
+    - Learner personas for the workshop/lessons: [Preliminary notes](https://hackmd.io/@coderefinery/learner-persona)
+        - For guiding changes to lessons based on common vision
+        - General learner personas could also be added to workshop page, manuals
+        - List them in each lesson
+            - Section should be added to lesson template also
+        - MM happy to lead
+    - Good to have: 
+        - Zulip to blog? Making knowledge available outside of chat -> Take up with whole community. 
+- AOB
+  - RD: Anyone have a blog that can be added to the nordic-rse blog aggregator?
+      - CR blog included :) 
+          - Note: if you want to blog for CodeRefinery, please do make suggestions, anything related to our work here is suitable
+
+
+## 2026-10-05
+
+Attending: AV, MJ, JM, SM, FB, MM, BT, RD, HM, TP, FR, SW
+
+Topic: Workshop lessons learned and feedback
+
+FYI: 
+- Carpentries partnership, e-mail coming, contact SW if interested in self-development as teacher
+- NeIC/ CodeRefinery certificate of participation, e-mail coming
+- CodeRefinery townhall meetings, two alternatives, same content: October 6, 10 CET, October 8, 14 CET
+    - Info about NeIC ending, Q&A, discussion, open for all
+- Making CR lessons FAIR blogpost WIP: https://github.com/coderefinery/coderefinery.org/pull/970 - comments welcome
+- CodeRefinery spring 2027 suggested dates: March 16-18 and 23-25 
+
+Call to action: 
+- Anyone interested in doing some data science with data from the recent workshop? 
+    - Live views + twitch recording views, questions asked, PRs/issues, lesson page access, YouTube views. 
+    - Data can influence decision making about the workshop
+    - MM interested
+    - Classroom data: SW to send email to hosts (for Oslo also send to FB in addition to Virginia)
+
+
+#### One good thing - one thing to improve
+
+1. Think about below topics on your own, until xx:23
+2. Discuss in breakoutroom (choose most interesting categories for you), take notes below, until xx:30 and next one until xx:45, come back to main room when out of discussion topics :)
+3. Share highlights in main room 
+
+**Categories:** 
+- Instructor/helper preparation
+    - Good: 
+        - Instructor prep sessions: good opportunity to test setup, screenshare works, practising coteaching mechanics... (even if it is repetitive: we will do it again next time in any case)
+    - To improve: 
+        - Earlier testing of technical setup especially regarding screen sharing (especially for new instructors)
+- Communication with team
+    - Good: 
+        - I think everything was good
+    - To improve: 
+        - More "invasive" hints to questions (maybe Host speaking from the off, instructor panel)
+        - Updating materials right until the last minute can be a bit stressful/prevent collaboration
+            - Not all changes done last minute do need to go in before teaching
+            - Tip: Have personal fork with notes
+            - Feature freeze for larger merges (more than typo, format) :+1: 
+- Teaching presentation
+    - To improve: 
+        - Self criticism: Need more rehearsing and better lesson plan preparation
+        - Some points in the notes needed more attention from the teachers (esp. Modular Code development)
+        - Not introducing topics pre-introduction (e.g. conda not needed for the git lessons)
+- Lesson materials
+    - Good: 
+        - Lots of work on the testing lesson (thanks Anja and Johann, and Radovan)
+        - Together with Julia managed to get Gitlab pretty much everywhere
+    - To improve: 
+        - Reproducible research will need to be updated with uv/pixi/etc coming up. We were thinking about already doing it this year, but it felt like a "not yet"
+        - Modular code lesson needs improvement, though the details are difficult to decide (to be discussed?)
+        - Testing lesson still needs (imho) some fixes and streamlining. We have opened issues, PRs are underway
+- Workshop setup (6 "half days", content distribution, number of exercises, .. )
+    - Good: 
+        - We managed to have a KIT in-person classroom! physical advertisement somehow worked!
+        - content overall is good
+    - To improve: 
+        - clearer prerequisites for second week, because the amount of different things is huge
+          - learner personas? 
+          - per lesson and for week 2 as a whole
+        - second week spread out more would help with 'digesting' topics
+        - Git a bit "too long" while too little time for week 2 topics. 
+            - A lecture about typing/linting + GitHub actions/ci/cd for that in week 1? ( actions are in docs and testing lessons, but introducing these things earlier would help)
+        - 30 minute padding is a bit confusing. Sometimes the day ends early and other times it goes all the way to the hour. It's useful to have some padding but it sometimes ends up taking away from the afternoon. Maybe less padding and just try to run to schedule really hard?
+- Full workshop experience in your role
+    - Good: 
+        - I enjoyed teaching +
+        - Meta-comment: I am fine with not everything being perfect because I know we can improve/align better next time, because epistemology is solid
+    - To improve: 
+        - I think I need to decide more clearly if I should focus on teaching or supporting 
+
+
+##### Highlights from participant feedback
+
+Many happy learners :heart: 
+
+- Audio test balancing important to do before each lesson
+- Help instructors get microphones
+- Twitch blocked on some org computers -> YouTube for streaming?
+- Answering questions by demonstration
+- Show how to clean up after git lessons
+- Lots of love for interactive exercises
+- Live help sessions wished
+- More time for reproducible research 
+- Wish for separating Q&A and teaching session
+
+## 2026-09-28
+
+Attending: MJ, JM, SW, SM, BT, HM, SR, RD, OT
+
+- Workshop updates and questions
+    - Social coding lesson tomorrow with new materials
+    - There may be questions we do not know, please no use of LLM to answer questions (they are biased towards US regulations), rather say we do not know and will find out later. 
+    - install help session tomorrow morning at 10 CET, please join if you can help
+    - studio links are in calendar invite
+    - PR waiting for GenAI
+- CodeRefinery townhall meetings: General meeting for the extended CodeRefinery community. We will have same discussion at the in-person meetup, so do not worry if you cannot join the townhall. 
+
+- RD: "lesson contibution guidelines" from last week, I mentioned it but needs higher authority to decide (I don't have anything new to say, )
+    - > We will do dedicated session on contribution guidelines after workshop
+
+## 2026-09-21
+
+* We talked abou the workshop this week
+    * All seems to be going well
+    * We had a prep session this week
+    * Idea: it seems March has a lot more breakout room interaction than September - like peolpe have more time in March
+        * Could it be March is the normal teaching (like we do now) and September is more MOOC-like (materials online, flipped classroom, our sessions are focused on exercise help).
+* Copenhagen in-person meeting
+    * No questions, is OK
+    * Ideas to discuss
+        * March normal teaching, September MOOC
+* RD: lesson contribution guidelines
+  * some time ago I said I would update lesson contribution guidelines to say that big changes are infrequent and you should mainly send suggestions about big changes
+  * Right now it says go ahead and submit big stuff (which isn't realistic)
+  * PR implementing this: https://github.com/coderefinery/manuals/pull/293
+
+
+
+## 2026-09-14
+
+Attending: BT, MJ, RD, BL, JM, SW, JR
+
+- Installation instructions
+    - Instructors check and if needed update for your exercises
+    - Tester needed for each OS
+        - Linux: JM
+        - Windows: JM
+        - Mac: BL
+- Workshop status
+    - ~~URGENT: New instructor needed for git day 1 morning!~~ Teaching both is ok for Jarno
+    - Classrooms
+        - Kiev: SW onboarding with classroom tomorrow.
+        - All other classrooms now on workshop page
+    - Registration, about 200 at this moment
+    - Exercise list: https://coderefinery.github.io/2026-09-22-workshop/exercises/ , check and update if needed
+    - Helpers needed: Add yourself to the sheet for: 
+        - Notes
+        - Exercise zoom 
+    - Monday morning final instructor check to test screenshare and audio, Monday 21.09 at 9 CEST; you can also join Monday 28.09 if you are teaching second week
+        - Join 30 min early before your session, if you would like to test come in the morning :) 
+- AOB
+    - Please remember to register for both CodeRefinery team meetup and NeIC AHM separately! Reminder e-mail coming later today to those that have not registered. 
+    - Lots of good discussions and connections from IRSC and RSECon, summary will follow 
+
+## 2026-09-07
+
+Attending: RD BT BL HM FR MJ MM TP SR DI
+
+* CR/NeIC meeting in Copenhagen
+  * Attending: RD, FR, Saska from UH, TP, MJ, BT, BL, DI?
+  * CR and NeIC have two different events with different registrations.
+  * NeIC provides hotel, CR doesn't book for you, but pays for it.
+
+* Workshop in two weeks
+    * KIT will have a in-person room also in week 2, so would like exercises update
+    * Instructors: please update the list of exercises (also for week two) on the webpage: https://coderefinery.github.io/2026-09-22-workshop/exercises/
+    * BT: AI lesson being updated (meeting this week to decide changes, hopefully most can be applied next week)
+    * FR: Adding gitlab tabs
+    * We went over the workshop spreadsheet and verified all instructors (except day 5 morning who weren't represented) gave a thumbs-up for "going OK".
+    * Helpers still need a bit of thought, but we have some and can find more later.
+
+
+
+## 2026-08-31
+
+Attending: FR, EG, JR, MM, OT, BT, JM, BB, SM, RD, SW, SR, HM, MJ
+
+- Working group status: 
+    - WIP: Social coding: 
+        - SR started the new licensing lesson gronded on EU law
+        - PR in preparation
+    - WIP: CodeRefinery publication: Looking for suitable journal and brainstorming focus
+    - WIP: AI assisted coding: 
+        - discussed changes, not implemented yet, issues were added (https://github.com/coderefinery/coding-with-ai/issues/17)
+        - next meeting next week, ping Bahar or meet in lesson development sessions 
+    - WIP: Behind the scenes tour: 
+        - getting role recordings in progress, please support Bahar if you get a request :) 
+        - Making a video after the workshop
+    - MOOC: 
+        - technical discussions ongoing, quizzes etc
+        - goal: keeping things close to current material/platform
+        - Possibility: Changes to sphinx lesson: opened an issue
+- Workshop status, 3 weeks to go: 
+    - Instructor sessions
+        - Intros done, many from outside
+        - Contact Richard if you want to discuss 
+        - Second set of sessions coming up this week: hands-on practice on co-teaching
+        - Session 3: Everyone should join
+    - Maintenance and development sessions upcoming, 
+    - Registration status: 
+        - 90 registrations
+        - Outreach channels
+            - Social media: Single posts on our different lessons: https://hackmd.io/@coderefinery/services -> Reposting workshop announcement with these every 2 days one? Open for other suggestions.
+            - Officially invite AI factories? - Message to PMO and WP1 for LUMI AI Factory
+            - MIMER via Ashwin
+            - E-mail template: https://coderefinery.github.io/2026-09-22-workshop/communication/ :+1: 
+            - deRSE event channel https://matrix.to/#/%23de-rse.org-events%3Amatrix.org?via=matrix.org&via=helmholtz.cloud&via=kit.edu
+            - KIT: MM will try to make an in-person room printing leaflets and spreading them physically
+            - UH: screens will advertize it for 2 weeks
+            - Århus: ongoing
+            - Aalto: https://www.doctoralcourses.fi/
+    - Installation instruction status -> new WG lead needed! SW writes what it means and sends e-mail
+        - Check full instructions on all Operating Systems
+            - New task find 3 people to test the instructions on and report back: Windows, MacOS, Linux
+    - Let Richard know if you would like to talk about your lesson, teaching, spirit, instructor guide, general co-teaching
+- Lesson maintainer meetup on Friday, let Samantha know if interested in joining.
+
+- Google Sheet "the one source of truth" about tasks for the autumn 2026 workshop: (link removed)
+
+## 2026-08-24
+
+No meeting
+
+## 2026-08-17
+
+Attending: EG, RD, AM, BT, DI, HM, JM, MJ, OT, SR 
+Agenda and notes: 
+- Quick round of intro
+- FYI: Newsletter sent this morning: https://hackmd.io/@coderefinery/CR_news26
+- Consortium COST action application interest? Looking for some grants to keep CodeRefinery after NeIC. If so under what topic? -> https://www.cost.eu/funding/open-call-a-simple-one-step-application-process/
+    - Topic suggestions: 
+        - RSE summerschool?
+        - Basic RSE skills in age of AI? 
+    - For now we don't have any "working group" but if there is interest we could form one (end of October next call)
+    - Grant has usually 4 working groups (2 for the topic, last time it was digital research and technical professional, and 2 for outreach and comms). Reporting: it can be 2 or 3 years, end of year report. Budget can be used for schools or workshop + network meeting budget. Partners can use money for travels for visits. 
+    - We can see next week if there is interest and maybe mention on zulip.
+- Workshop status:
+    - 48 registrations, please help advertizing, majority from Finland so far (25).
+        - Q: who is the key ~~"spamming"~~ehm **communication** person at your organisation that can "amplify the message"? Tell Enrico :)
+    - Instructor onboarding and practice sessions starting this week (choose one of the 2 options per sessions), everyone should attend one of the final instrutor preparation sessions (monday before each course week)
+        - CodeRefinery instructor intro (session 1, alternative 1) 21/8 (EG will be there 9:00 CET) (1hr, broad intro, probably redundant for experienced instructors) 
+        - Instructor practice 2/9 and 21/9 (2hr, get hands-on practice.  Experienced instructors can come help mentor new instructors.)
+        - EG can get in touch and remind people to accept or reject the events.
+    - Set notes watchers and helpers per day
+    - Reminder to instructors to check their assignment and give ok (react to message or ask to be switched): https://coderefinery.zulipchat.com/#narrow/channel/316508-coderefinery-tools-workshop/topic/instructors/near/603394929
+    - Please find times to check-in, work on lesson materials and prepare for teaching with your co-instructor and lesson maintainer (of separate) now
+- Working group status: (depending on who is around, please let's do a round)
+    - AI working group 26/8 11:00 CET (see calendar event)
+    - Social coding: Enrico and Sabry to resume the work, and they can find a time
+- LAIF WP2 lesson (internal, given by Sabry)
+- LAIF + "MIMER" collaboration on AI agents (EG mentioned that RSEs are happy to be peer reviwers or any help is needed)
+
+
+## 2026-08-10
+
+Attending: MJ, BT, DP, SW, SR, HM, OT,
+
+Agenda and notes: 
+- Short introduction round 
+- Working group reports
+    - Social coding
+        - SR working on a document and would like to meet with the lawyer soon
+        - connecting to AI
+        - target is to get it ready for september workshop
+        - webinar in addition to workshop
+    - MOOC: work ongoing with git-intro lesson, making MOOC suitable 
+        - potential goal to have something at in-person meeting
+    - Citable lessons (lesson updates, manuals, blog)
+    - AI working group will be in contact 11.8
+- Workshop status
+    - Currently 37 registrations, please advertize the workshop 
+        - CodeRefinery event page: https://coderefinery.github.io/2026-09-22-workshop/ including example announcement texts: https://coderefinery.github.io/2026-09-22-workshop/communication/
+        - Poster: https://github.com/coderefinery/posters/tree/main/2026_autumn_workshop (you can use as is, adapt yourself or ask me to adapt it for you)
+        - Example of an adapted event page from CSC: https://csc.fi/en/training-calendar/17097/
+        - Feel free to reuse any texts and contribute back your own :)
+    - Instructor preparations starting next week. 
+        - Check your role assignment and let SW know that it is ok (see https://coderefinery.zulipchat.com/#narrow/channel/316508-coderefinery-tools-workshop/topic/instructors/near/603394929)
+        - Each of the three instructor sessions has 2 alternatives, try to join at one of the options, even if you have been teaching before. 
+        - Provide feedback on the training. 
+        - Please find times to check-in, work on lesson materials and prepare for teaching with your co-instructor and lesson maintainer (of separate) now
+        - Also check: https://hackmd.io/@coderefinery/cr_spring26_team_feedback and https://coderefinery.zulipchat.com/#narrow/channel/316508-coderefinery-tools-workshop/topic/lessons.20learned.20and.20feedback/with/582491158 for possible improvements and things to keep in the lessons
+    - ...?
+- Reminder to register for CodeRefinery in-person meetup (19.-21.10), registration link sent by email on 17.6: https://link.webropolsurveys.com/S/04856AB9BF171025
+- NeIC AHM - GenAI lesson, anyone interested in co-teaching it with Bahareh?
+    - https://indico.neic.no/event/295/ 
+- CodeRefinery beyond 26
+    - Steering group meeting early September -> suggestions provided
+    - Social media 
+        - Currently ongoing action about services + workshop
+        - Next: Social media action about team (preparations during september)
+    - Town hall in October?
+        - 8.10 at 14 CET in Zoom?
+            - not that week or week after 
+            - ok, send placeholder
+    - Governance charter: is ready and was accepted by Steering group and team, though it talks about CodeRefinery organization, unclear what that will be
+    - ...?
+- AOB
+- Looking for host of the weekly meeting for next two weeks, contact SW :)
+
+## 2026-08-03
+
+Attending: OT, RD, SW
+
+Agenda and notes:
+
+- Related discussion on :
+    - https://yle.fi/a/74-20237806
+        Summary: talks about how europe is dependent on US companies for its data processing. LUMI can't be used for sensitive data. Google didn't have spare capacity to give to Andrea's group for the work (which we heard from the inside, too). Talks about how the US limited one of Antropic's models (but it didn't affect them directly, but makes them think).
+    - AI tools in our organizations
+---
+
+What is going on within the project: 
+- [NeIC news](https://coderefinery.zulipchat.com/#narrow/channel/507798-coderefinery-info/topic/NeIC.20info/near/605963909) recap and implications
+- [Welcome to Uni Helsinki!](https://coderefinery.org/about/partners/)
+- **Working group** reports
+    - Installation instructions
+    - MOOC
+    - Behind the scenes
+    - Citable lessons
+        - [Bioschemas](https://coderefinery.github.io/documentation/reusing/)
+        - [Zenodo](https://github.com/coderefinery/documentation/pull/345)
+    - Data steward learner persona
+    - Social coding 
+    - Evita
+    - JORSE paper
+- **Manuals** updates
+    - Lesson development
+- Lesson **maintainers**
+    - Meeting 4.9 -> let SW know if you want to join
+- **September workshop** status
+    - [Event page](https://coderefinery.github.io/2026-09-22-workshop/)
+    - 29 registrations
+    - [instructor confirmations](https://coderefinery.zulipchat.com/#narrow/channel/316508-coderefinery-tools-workshop/topic/instructors/near/603394929)
+    - [Planning sheet](https://docs.google.com/spreadsheets/d/1sWaJdE7m9f6Ml2m-XMX-oAaoS3SjVXPEdcE2Jnhjdqw/edit?usp=sharing)
+        - moved one instructor training to earlier (to give enough pre-run time before workshop), calendar invite is updated
+- CodeRefinery in-person **meetup**
+    - October 19-21
+    - Copenhagen
+    - (last ever!) NeIC AHM 21-22.10 , including a 2 hour coding with AI CodeRefinery workshop, if instructors are interested. 
+    - Registration for CR meetup: https://link.webropolsurveys.com/S/04856AB9BF171025 (DL mid September)
+    - Registration for NeIC AHM will open soon. 
+- **Outreach**
+    - Accepted talk at [First International research software conference](https://www.researchsoft.org/irsc/)  
+    - CodeRefinery "services" 
+        - [Social media](https://hackmd.io/@coderefinery/services)
+            - Research Software Engineering - add a separate post? RSE level 0 training? Groundwork for RSE, fundamentals, something
+            - RD: I gave all a read and I say "good to go" and "just what is needed".
+        - Blogpost WIP
+    - CodeRefinery team credit
+        - WIP with Vilma 
+- What will CodeRefinery be beyond 2027?
+    -> [CodeRefinery governance](https://github.com/coderefinery/governance-charter) needs work
+    - Town hall?
+        - intro to situation + open opinion/thought/sharing
+        - good idea
+- Newsletter drafting: https://hackmd.io/@coderefinery/CR_news25
+
+
+## Summer break 2026-07-13 until 2026-08-03
+
+:::danger
+
+Summer break during July
+
+:::
+
+---
+
+## 2026-07-06 Summertime
+
+Attending: RD BT
+
+* BT's video about how teaching works (what's needed)
+* Going over the instructor training material (brief discusion, will read async and give feedback)
+* Meeting ended early
+
+
+
+## 2026-06-29 CodeRefinery and NeIC
+
+Attending: AM, SW, JM, RD, BT
+
+- Sharing the news as written here: https://coderefinery.zulipchat.com/#narrow/channel/507798-coderefinery-info/topic/NeIC.20info/near/605963909
+- NeIC and CodeRefinery
+    - CodeRefinery currently still follows NeICs project model: PPS 
+        - NeIC provides training in the PPS model
+        - Alternative model is in place via Governance document which has been accepted by the steering group of CodeRefinery3
+    - SW as project manager has weekly meeting with NeIC project owner: support and guidance
+    - SW has monthly meetings with other project managers and owners: experience sharing and project development
+    - SW has quarterly meetings with Steering Group: report and guidance
+    - CodeRefinery uses NeIC indico for workshop registration management
+    - NeIC provides possibility for team to further develop via Carpentries partnership and PPS training
+        - Both still available for 2026, Carpentries until summer 2027
+    - NeIC funds visit to conferences for team members
+        - though not much used currently
+    - NeIC funds yearly CodeRefinery face to face team meeting 
+        - though many team mebers also used own funds already
+    - NeIC gives us a formal collaboration agreement that our organizations signed to commit to providing your time to the project
+        - unclear how problematic not having an agreement can be
+- CodeRefinery has governance in place: https://github.com/coderefinery/governance-charter/blob/main/governance-charter.md
+   - Needs some updates and  implemenntation plan. Anyone interested in preparing it for steering group review? Including  coming up with 'what do we need as a community from our organizations' for successful collaboration? 
+   - Add your initials here: SW, ...
+
+
+- What are your thoughts, worries, ideas?
+    - Governance: Without active funding, how does it work? Indico replacement etc
+        - Add section to governance charter on risk and mitigation
+    - Without funding for face2face: Merge with Nordic-RSE (or NoBSC)!
+    - People in CR already are in-kind: Not much changing for them
+    - Though coordinator could be a risk, and indico
+        - Getting new tools approved is difficult by organizations (if we were to find a new tool that suits our needs: support for multiple event managers from different organizations)
+        - Indico may be possbile to keep as Nordic collab, we will beg!
+    - Keep an eye on other risk factors too: domain, Zulip etc. 
+    - Can we do CodeRefinery domain renewal now? Current expires in Feb 2027
+    - What of these renewals etc can we frontload to now?
+    - Collaboration agreement: forces people to same page, shared vision
+        - Benefit to keep that going is seen in team
+    - Have something to agree to, benefits clear, something to "sign", 
+        - Make in-person classroom support a benefit of being part of it?
+
+
+- What can we do now to make collaboration as easy as possible in the future?
+    - Implement lesson maintainers and clarify their roles
+    - E-mails with placeholders to predict future schedule is good, few months before the event
+    - Combination with other meetups for in-person meetings
+
+- Lesson design, instructor roles etc manuals are being updated
+    - RD will share on chat once things are implemented
+        - https://coderefinery.github.io/manuals/lesson-philosophy/
+Biggest new page, the "lesson philosophy" page that says "what makes a lesson a coderefinery-style lesson"
+
+- TODO: transfer https://hackmd.io/6QWrlXY5SkOqHS784EbsbA (CR wokrshop and materials definition) to manual 
+
+Hosts for 6.7: RD, 13.7: XX
+       
+
+
 ## 2026-06-22 Lesson maintainer
 
 Attending: RD, JH, OT, BT, MJ, JM, SW
